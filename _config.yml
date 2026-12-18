@@ -14,9 +14,9 @@ timezone: Asia/Taipei
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: HTLin1018 # the main title
+title: HTLin # the main title
 
-tagline: 讀論文與 BCI 專案筆記 # it will display as the subtitle
+tagline: 學習 BCI 相關知識的學習筆記。 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   學習 BCI 相關知識的學習筆記。
